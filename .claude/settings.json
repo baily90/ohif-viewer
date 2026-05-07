@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yarn run *)",
+      "Bash(grep -E \"\\\\.\\(js|ts|tsx|jsx\\)$\")",
+      "Bash(grep -E \"index\\\\.\\(tsx?|jsx?\\)$\")",
+      "Bash(yarn build *)",
+      "Bash(cross-env NODE_ENV=production yarn run build)",
+      "Bash(npx cross-env *)",
+      "Bash(NX_DAEMON=false NX_SKIP_NX_CACHE=true npx lerna run build:viewer --stream)",
+      "Bash(npx nx *)",
+      "Bash(npx lerna *)",
+      "Bash(NX_VERBOSE_LOGGING=true npx lerna run build:viewer --stream)",
+      "Bash(grep -E \"\\\\.\\(tsx?|jsx?|svg\\)$\")"
+    ]
+  }
+}
